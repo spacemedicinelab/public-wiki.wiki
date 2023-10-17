@@ -1,3 +1,3 @@
 
 ## Python
-[Jupyter Notebook + VS Code](Jupyter-Notebook)
+[Jupyter Notebook + VS Code](Py-Jupyter-Notebook)
