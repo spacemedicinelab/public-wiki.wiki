@@ -46,7 +46,7 @@ After the patient submit the survey, the entire instrument (including clinical d
 
 ![HBOT_survey_edit_response](img/HBOT_survey_edit_response.png)
 
-## General Procedures
+## General Procedure
 
 ### Enter demographics info and HBOT indication
 Make sure important demographics and clinical fields are filled out in "Demographics" and "Pre Treatment Information" before sending the survey to the patient, especially the **HBO or non-UHMS indication**. This is to **ensure that the branching logic of the registry works properly**, so the patient gets all the questionnaires required for that indication.
@@ -59,14 +59,14 @@ Key fields to enter before sending the survey:
 
 ![HBOT_clinical_fields_before_survey_0](img/HBOT_clinical_fields_before_survey_0.png)
 
-### Indicate that patient can complete questionnaires
-There are a few questionnaires that you need to pay special attention to. See below for example, the questions in some questionnaires only show up in the survey after you check the box for "Yes" (patient _is_ able to complete the questionnaire).
+### Indicate that patients can complete the questionnaires
+There are a few questionnaires that you need to pay special attention to. See below for example, some questionnaires only show up in the survey after you check the box for "Yes" (patient _is_ able to complete the questionnaire).
 
 ![HBOT_clinical_fields_brefore_survey_1](img/HBOT_clinical_fields_brefore_survey_2.png)
 
 ![HBOT_clinical_fields_brefore_survey_2](img/HBOT_clinical_fields_brefore_survey_1.png)
 
-### Send Survey to Patients
+### Send survey to patients
 You will see this new drop down menu `Survey Options` for the instruments that have surveys enabled:
 
 ![HBOT_survey_options_1](https://user-images.githubusercontent.com/14019905/235525818-ff9c9f80-867b-4b6e-8cff-4fca418d298a.png)
