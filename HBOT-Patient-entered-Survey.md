@@ -48,11 +48,18 @@ After the patient submit the survey, the entire instrument (including clinical d
 
 ## General Procedures
 
-### Fill out clinical fields
-Make sure all clinical fields are filled out in "Pre Treatment Information" before sending the survey to the patient, especially the **HBO or non-UHMS indication**. This is to **ensure that the branching logic of the registry works properly**, so the patient gets all the questionnaires required for that indication.
+### Enter demographics info and HBOT indication
+Make sure important demographics and clinical fields are filled out in "Demographics" and "Pre Treatment Information" before sending the survey to the patient, especially the **HBO or non-UHMS indication**. This is to **ensure that the branching logic of the registry works properly**, so the patient gets all the questionnaires required for that indication.
+
+Key fields to enter before sending the survey:
+- Date of referral
+- Date of birth (or Age at referral)
+- Is HBO2 treatment indicated: `Yes (will be treated at our unit)`
+- Confirmed indication(s) for HBO2
 
 ![HBOT_clinical_fields_before_survey_0](img/HBOT_clinical_fields_before_survey_0.png)
 
+### Indicate that patient can complete questionnaires
 There are a few questionnaires that you need to pay special attention to. See below for example, the questions in some questionnaires only show up in the survey after you check the box for "Yes" (patient _is_ able to complete the questionnaire).
 
 ![HBOT_clinical_fields_brefore_survey_1](img/HBOT_clinical_fields_brefore_survey_2.png)
