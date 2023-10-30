@@ -2,7 +2,6 @@
 A few centers are exploring the possibilities of allowing patients to enter questionnaire responses directly into REDCap in the form of surveys. To achieve that, I’ve edited the project template such that the clinical data don’t appear on the surveys. This involved adding REDCap “Action Tags” to the clinical data fields in the Data Dictionary. Everything else should still work the same.
 
 #### Questionnaires supported
-Currently, the questionnaires that supports patient self-entered surveys are:
 - Bladder Questionnaire
 - Bowel Symptoms Questionnaire
 - Head & Neck Questionnaire
@@ -16,8 +15,8 @@ Currently, the questionnaires that supports patient self-entered surveys are:
 - EQ5D survey
 - Patient Exit Questionnaire (UK)
 
-#### Questionnaires not-supported
-The questionnaires not supported (contains clinical data), includes but not limited to:
+#### Questionnaires not supported
+Some questionnaires contain clinical fields and are therefore hidden in the surveys. It includes but not limited to:
 - DAN Scuba Epidemiology Reporting Form
 - AAOS Hip Questionnaire
 
