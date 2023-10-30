@@ -1,10 +1,12 @@
 # HBO Patient-entered REDCap Survey
 A few centers are exploring the possibilities of allowing patients to enter questionnaire responses directly into REDCap in the form of surveys. To achieve that, I’ve edited the project template such that the clinical data don’t appear on the surveys. This involved adding REDCap “Action Tags” to the clinical data fields in the Data Dictionary. Everything else should still work the same.
 
+#### Questionnaires supported
 Currently, the questionnaires that supports patient self-entered surveys are:
 - Bladder Questionnaire
 - Bowel Symptoms Questionnaire
 - Head & Neck Questionnaire
+  - Including _Pre Surgical Intervention_
 - Laryngeal Soft Tissue Radionecrosis Questionnaire
 - Perianal Crohns Symptom Index
 - HOOS Hip Survey (Hip dysfunction and Osteoarthritis Outcome Score)
@@ -12,6 +14,12 @@ Currently, the questionnaires that supports patient self-entered surveys are:
 - Neurobehavioral Symptom Inventory
 - Long-COVID survey
 - EQ5D survey
+- Patient Exit Questionnaire (UK)
+
+#### Questionnaires not-supported
+The questionnaires not supported (contains clinical data), includes but not limited to:
+- DAN Scuba Epidemiology Reporting Form
+- AAOS Hip Questionnaire
 
 ## Enable REDCap Instruments as Survey
 Go to REDCap "Online Designer" page for the registry project. Click the "Enable" button next to the instruments:
