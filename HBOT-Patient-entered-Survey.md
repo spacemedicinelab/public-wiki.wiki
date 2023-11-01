@@ -64,7 +64,9 @@ Key fields to enter before sending the survey:
 - Is HBO2 treatment indicated: `Yes (will be treated at our unit)`
 - Confirmed indication(s) for HBO2
 
-![HBOT_clinical_fields_before_survey_0](img/HBOT_clinical_fields_before_survey_0.png)
+Scroll down to see if the indication-specific questionnaires are showing up properly. Don't forget to save the page afterwards❕
+
+![HBOT_clinical_fields_before_survey_0](https://github.com/spacemedicinelab/public-wiki/assets/14019905/069bf183-7b47-426f-a4d8-df58cb34422f)
 
 ### Indicate that patients can complete the questionnaires
 There are a few questionnaires that you need to pay special attention to. See below for example, some questionnaires only show up in the survey after you check the box for "Yes" (patient _is_ able to complete the questionnaire).
@@ -74,7 +76,10 @@ There are a few questionnaires that you need to pay special attention to. See be
 ![HBOT_clinical_fields_brefore_survey_2](img/HBOT_clinical_fields_brefore_survey_1.png)
 
 ### Send survey to patients
-You will see this new drop down menu `Survey Options` for the instruments that have surveys enabled:
+Before sending out the survey to patients, ensure that you have ***saved*** all the information entered in the "Pre treatment information" form (or whichever form of that survey), such that all the questionnaires are displayed correctly.
+
+
+You will see this drop down menu `Survey Options` at the top of the form that have surveys enabled:
 
 ![HBOT_survey_options_1](https://user-images.githubusercontent.com/14019905/235525818-ff9c9f80-867b-4b6e-8cff-4fca418d298a.png)
 
