@@ -46,8 +46,10 @@ This is to prevent the situation that, under the default setting, when a patient
 To avoid the risk of losing data, check the box **_Allow respondents to return without a code_** such that the `Start Over` option never shows up. After the survey is completed, the survey link will be closed.
 
 ### User Rights: Edit survey responses
-For the REDCap users who are responsible for entering and updating the data in REDCap, check the following boxes to allow them to "Edit survey responses" for all 3 instruments. You can find this setting by going to the User Rights page, then click the name of the user role to edit the role privilege.
-![HBOT_survey_user_rights_edit](img/HBOT_survey_user_rights_edit.png)
+For the REDCap users who are responsible for entering and updating the data in REDCap, check the following boxes to allow them to "Edit survey responses" for all 3 instruments.
+You can find this setting by going to the **User Rights** page, then click the name of the user group to edit their role privileges:
+
+![image](https://github.com/spacemedicinelab/public-wiki/assets/14019905/d235e67b-78b6-4ffb-ad17-25e76bdcdd4b) ![HBOT_survey_user_rights_edit](img/HBOT_survey_user_rights_edit.png)
 
 After the patient submit the survey, the entire instrument (including clinical data) will be in read-only state and no longer editable. Only users with the above privilege can make further edits or add information in that page. You will find an `Edit response` button at the top of the record page to unlock the instrument.
 
