@@ -36,12 +36,14 @@ We HIGHLY recommend that you use the following settings for **_Allow 'Save & Ret
 ![allow Save & Return Later](https://user-images.githubusercontent.com/14019905/234994960-a42b9e9c-b4c8-4cf8-8b3b-9629e2a6b0f5.png)
 
 This is to prevent the situation that, under the default setting, when a patient submits a **partial** survey response without completing all the required fields, they would see the following notice.
+<details><summary>(Click to expand)</summary>
 
 > **You have partially completed this survey.**\
 > You have not completed the entire survey, and your responses are thus considered only partially complete. For security reasons, you will not be allowed to continue taking the survey from the place where you stopped. So you have the option to 1) leave your survey responses unchanged as they are, or 2) you may start the survey over from the beginning so that you may complete it (this will delete all your previously existing responses when you begin again). To start the survey again, click the button below.\
 > `Start Over`
 
 `Start Over` button will _clear out all data entered_ in the form Pre Treatment Information/Treatment and Outcome (including clinical data and selected indications), not just the survey portion.
+</details>
 
 To avoid the risk of losing data, check the box **_Allow respondents to return without a code_** such that the `Start Over` option never shows up. After the survey is completed, the survey link will be closed.
 
