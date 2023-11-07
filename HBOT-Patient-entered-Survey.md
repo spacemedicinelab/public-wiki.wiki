@@ -2,10 +2,10 @@
 A few centers are exploring the possibilities of allowing patients to enter questionnaire responses directly into REDCap in the form of surveys. To achieve that, I’ve edited the project template such that the clinical data don’t appear on the surveys. This involved adding REDCap “Action Tags” to the clinical data fields in the Data Dictionary. Everything else should still work the same.
 
 #### Questionnaires supported
+Pre and Post Treatment/Outcomes
 - Bladder Questionnaire
 - Bowel Symptoms Questionnaire
 - Head & Neck Questionnaire
-  - Including _Pre Surgical Intervention_
 - Laryngeal Soft Tissue Radionecrosis Questionnaire
 - Perianal Crohns Symptom Index
 - HOOS Hip Survey (Hip dysfunction and Osteoarthritis Outcome Score)
@@ -14,6 +14,17 @@ A few centers are exploring the possibilities of allowing patients to enter ques
 - Long-COVID survey
 - EQ5D survey
 - Patient Exit Questionnaire (UK)
+
+Pre Surgical Intervention
+- Head & Neck Questionnaire
+
+Followup Surveys
+- (everything above)
+- Hyperbaric Treatment Satisfaction Questionnaire
+- Hyperbaric Visual Change Questionnaire
+- UK-specific Measures
+- Carbon Monoxide Followup Surveys
+> ⚠️ Note that the 30-day Followup survey is not yet supported as it contains a few outcome measures. If you'd like to enable that as a survey, please contact us.
 
 #### Questionnaires not supported
 Some questionnaires contain clinical fields and are therefore hidden in the surveys. It includes but not limited to:
