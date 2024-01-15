@@ -1,4 +1,6 @@
 # HBO Patient-entered REDCap Survey
+> The most up-to-date version of this document is located: https://github.com/spacemedicinelab/public-wiki/wiki/HBOT-Patient-entered-Survey
+
 A few centers are exploring the possibilities of allowing patients to enter questionnaire responses directly into REDCap in the form of surveys. To achieve that, I’ve edited the project template such that the clinical data don’t appear on the surveys. This involved adding REDCap “Action Tags” to the clinical data fields in the Data Dictionary. Everything else should still work the same.
 
 #### Questionnaires supported
