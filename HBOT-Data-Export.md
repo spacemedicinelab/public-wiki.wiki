@@ -1,0 +1,35 @@
+
+### Export selected instruments only
+In the page **Data Exports, Reports, and Stats**, instead of exporting all data, click `Make custom selections`:
+
+<img width="899" alt="click `Make custom selections`" src="https://github.com/spacemedicinelab/public-wiki/assets/14019905/22bcbcc9-edfe-4c34-8f93-e2462e13f885">
+
+
+_Hold `shift`_ and select the first 4 instruments, then do `Export Data`.\
+If it's still too big for REDCap to export, click `+ Create report` and continue the steps below.
+
+<img width="899" alt="_Hold `shift` and select the first 4 instruments" src="https://github.com/spacemedicinelab/public-wiki/assets/14019905/45f49441-b602-4c1c-bc30-a7180f2c4589">
+
+### Export recent 12 months of records
+
+<img width="899" alt="Name the report anything" src="https://github.com/spacemedicinelab/public-wiki/assets/14019905/5f429960-d5da-4156-a5e8-a93a1d8ecf14">
+
+Give the report a name, then scroll all the way down... until you find `STEP 3`, and click `Use advanced logic`.
+
+<img width="899" alt="click `Use advanced logic`" src="https://github.com/spacemedicinelab/public-wiki/assets/14019905/0e24151e-1edb-4477-8656-58ca8f97061d">
+
+It should bring up a text box where you can input the following REDCap logic.
+It filters out all the records of a referral date within the recent 1 year, so you should be able to keep using the same report for future quarterly data exports. If it's still too big for REDCap to handle you can change the `< 1` to `< 0.75` (9 months) or `< 0.5` (6 months), etc.
+
+```
+[date_refer]<>'' AND datediff([date_refer], 'today', 'y') < 1
+```
+This assume that you have a referral date for all of your records.
+
+After saving the report, do NOT "View report" as it might crash REDCap again.
+Instead `Return to my reports and exports`.
+<img width="598" alt="Save and 'Return to my reports and exports'" src="https://github.com/spacemedicinelab/public-wiki/assets/14019905/f03918ea-ecc0-48db-ad87-db07ef07b82a">
+
+### Export data of a particular report
+Now we are back to the "Data Exports, Reports, and Stats" page. Find the newly saved report at the bottom and select `Export data`
+<img width="899" alt="export data of the new report" src="https://github.com/spacemedicinelab/public-wiki/assets/14019905/714f248a-faf4-46ca-ba42-b418dac1fbb3">
