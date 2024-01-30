@@ -10,7 +10,7 @@ If it's still too big for REDCap to export, click `+ Create report` and continue
 
 <img width="899" alt="_Hold `shift` and select the first 4 instruments" src="https://github.com/spacemedicinelab/public-wiki/assets/14019905/45f49441-b602-4c1c-bc30-a7180f2c4589">
 
-### Export recent 12 months of records
+### Create a report for recent 12 months of data
 
 <img width="899" alt="Name the report anything" src="https://github.com/spacemedicinelab/public-wiki/assets/14019905/5f429960-d5da-4156-a5e8-a93a1d8ecf14">
 
@@ -25,11 +25,15 @@ It filters out all the records of a referral date within the recent 1 year, so y
 [date_refer]<>'' AND datediff([date_refer], 'today', 'y') < 1
 ```
 This assume that you have a referral date for all of your records.
+If you know you use the field "Date this redcap record was started" more consistently, change _both_ of the `[date_refer]` in the logic above to `[demo_date]`.
+
+<img width="600" alt="image" src="https://github.com/spacemedicinelab/public-wiki/assets/14019905/7c90f600-1353-476a-a23e-a68ee2b4169c">
+
 
 After saving the report, do NOT "View report" as it might crash REDCap again.
 Instead `Return to my reports and exports`.
 
-<img width="598" alt="Save and 'Return to my reports and exports'" src="https://github.com/spacemedicinelab/public-wiki/assets/14019905/f03918ea-ecc0-48db-ad87-db07ef07b82a">
+<img width="600" alt="Save and 'Return to my reports and exports'" src="https://github.com/spacemedicinelab/public-wiki/assets/14019905/f03918ea-ecc0-48db-ad87-db07ef07b82a">
 
 ### Export data of a particular report
 Now we are back to the "Data Exports, Reports, and Stats" page. Find the newly saved report at the very bottom and select `Export data`
