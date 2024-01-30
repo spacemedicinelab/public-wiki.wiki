@@ -28,8 +28,10 @@ This assume that you have a referral date for all of your records.
 
 After saving the report, do NOT "View report" as it might crash REDCap again.
 Instead `Return to my reports and exports`.
+
 <img width="598" alt="Save and 'Return to my reports and exports'" src="https://github.com/spacemedicinelab/public-wiki/assets/14019905/f03918ea-ecc0-48db-ad87-db07ef07b82a">
 
 ### Export data of a particular report
-Now we are back to the "Data Exports, Reports, and Stats" page. Find the newly saved report at the bottom and select `Export data`
+Now we are back to the "Data Exports, Reports, and Stats" page. Find the newly saved report at the very bottom and select `Export data`
+
 <img width="899" alt="export data of the new report" src="https://github.com/spacemedicinelab/public-wiki/assets/14019905/714f248a-faf4-46ca-ba42-b418dac1fbb3">
