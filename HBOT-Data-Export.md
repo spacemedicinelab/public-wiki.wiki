@@ -1,4 +1,11 @@
+## Purpose
+To solve REDCap crashing while exporting too many records, create a REDCap report that selects ONLY the records from the recent `#` months. Then you can export just the data defined this report.
+> NOTE: This report uses the "Date referral received at your unit" for date comparison.
+> If you want to use the field "Date this redcap record was started" instead, you can change the logic to use `[demo_date]`.
+>
+> <img width="600" alt="image" src="https://github.com/spacemedicinelab/public-wiki/assets/14019905/7c90f600-1353-476a-a23e-a68ee2b4169c">
 
+## Instructions
 ### Export selected instruments only
 In the page **Data Exports, Reports, and Stats**, instead of exporting all data, click `Make custom selections`:
 
@@ -24,18 +31,18 @@ It filters out all the records of a referral date within the recent 1 year, so y
 ```
 [date_refer]<>'' AND datediff([date_refer], 'today', 'y') < 1
 ```
-This assume that you have a referral date for all of your records.
-If you know you use the field "Date this redcap record was started" more consistently, change _both_ of the `[date_refer]` in the logic above to `[demo_date]`.
 
-<img width="600" alt="image" src="https://github.com/spacemedicinelab/public-wiki/assets/14019905/7c90f600-1353-476a-a23e-a68ee2b4169c">
+> This logic assumes that date of referral has been entered for all patients.
+> If you want to change the logic to use "Date this redcap record was started" instead, change _both_ of the `[date_refer]` in the logic above to `[demo_date]`.
 
 
+### Save the report
 After saving the report, do NOT "View report" as it might crash REDCap again.
 Instead `Return to my reports and exports`.
 
 <img width="600" alt="Save and 'Return to my reports and exports'" src="https://github.com/spacemedicinelab/public-wiki/assets/14019905/f03918ea-ecc0-48db-ad87-db07ef07b82a">
 
-### Export data of a particular report
+### Export data from a report
 Now we are back to the "Data Exports, Reports, and Stats" page. Find the newly saved report at the very bottom and select `Export data`
 
 <img width="899" alt="export data of the new report" src="https://github.com/spacemedicinelab/public-wiki/assets/14019905/714f248a-faf4-46ca-ba42-b418dac1fbb3">
