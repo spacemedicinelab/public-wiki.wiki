@@ -38,4 +38,4 @@ Successfully installed Bottleneck-1.3.2 ImageHash-4.2.1 Jinja2-2.11.2 MarkupSafe
 ```
 
 ## Next Step
-Now you can proceed to the next step in the wiki: [Set up VS Code](https://github.com/spacemedicinelab/hbot-analysis-python/wiki/Set-up-VS-Code).
+Now you can proceed to the next step in the wiki: [[Set up VS Code]]
