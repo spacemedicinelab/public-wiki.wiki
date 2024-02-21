@@ -28,9 +28,9 @@ If changing the kernel was successful, you should be able to see the name of the
 
 
 ### Run Python code blocks
-Now you should be able to run the code by clicking the ▶️ button.
+Now you should be able to run the code by clicking the `⏩ Run All` or ▶️ button in each cell.
 
-The two ▶️ buttons on the top right corner are also useful to know: "run all the code above this point" and "run all the code after this point."
+The two ▶️ buttons at the top right corner are also useful to know: "run all the code above this point" and "run all the code after this point."
 
 ![Execute cell in VSCode](https://github.com/spacemedicinelab/public-wiki/assets/14019905/d8e440d1-a8be-49ab-997d-c8c1bd3554e2)
 
