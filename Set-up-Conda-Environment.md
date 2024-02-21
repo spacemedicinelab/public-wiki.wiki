@@ -1,4 +1,5 @@
 > Anaconda is an all-in-one Python development suite.
+
 Conda is an open-source package management system and environment management system for `Python`. Essentially, it allows you to create isolated programming "environments" in your computer that **resolves dependencies in Python and Python packages**.
 
 ### 1. Install Anaconda
@@ -18,7 +19,9 @@ If prompted "The following NEW packages will be INSTALLED: ..." `Proceed ([y]/n)
 ```
 conda activate py-11
 ```
-Now you should see the text `(py-11)` in your Terminal like so: 
+Now you should see the text `(py-11)` in your Terminal like so:
+
+![activate the new conda environment "py-11"](https://github.com/spacemedicinelab/public-wiki/assets/14019905/5c3d8735-8436-4057-adf1-1c51674c5b1a)
 
 ### 4. Install `pip` packages
 Run the following command to install a few packages
@@ -26,7 +29,6 @@ Run the following command to install a few packages
 ```
 pip3 install statannotations==0.5.0
 ```
-Wait for everything to install.
 
 If you encounter any error, double check if you have the correct conda environment activated--it should say `(py-11)` in your Terminal.
 If not, go back to step 3.
