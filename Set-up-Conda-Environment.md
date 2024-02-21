@@ -39,4 +39,4 @@ Successfully installed statannotations-0.5.0
 ```
 
 ## Next Step
-Now you can proceed to the next step in the wiki: [Set up VS Code](https://github.com/spacemedicinelab/hbot-analysis-python/wiki/Set-up-VS-Code).
+Now you can proceed to the next step in the wiki: [[Set up VS Code]]
