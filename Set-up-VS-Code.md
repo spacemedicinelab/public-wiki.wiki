@@ -1,19 +1,24 @@
 
-## Download the latest VS Code
+### Download the latest VS Code
 https://code.visualstudio.com/
 
-## Install Python/Jupyter extensions
+### Install Python extensions
 In the Extensions page (left bar, icon looks like 4 squares), search `python`
 
 ![Search Python in Extensions](https://github.com/spacemedicinelab/public-wiki/assets/14019905/0ce2da81-a2c2-42c2-b3a9-1ff68b5445d8)
 
 Install the first one, which should be the latest official `Python` extension published by Microsoft, also install its extension pack `Pylance`.
 
+### Install Jupyter Notebook extensions
 ![Search Jupyter in Extensions](https://github.com/spacemedicinelab/public-wiki/assets/14019905/82b8523e-f84f-457b-af84-890d47a418b5)
 
 Search `Jupyter` in Extensions, install the first one which should also be the official extension published by Microsoft. This already includes a pack of 4 other extension. 
 
-## Open notebook in VS Code
+### Open project in VS Code
+Go back to the home page or the 1st tab on the left (Explorer), open the project folder (or the folder that contains the `.ipynb` notebook that you are intended to edit/run, create a separate folder if you haven't already):
+
+<img width="597" alt="Use 'Open Folder' to find and open the project folder" src="https://github.com/spacemedicinelab/public-wiki/assets/14019905/ef1a7aa1-d63e-4116-ab43-a72074ef2dd2">
+
 ### Change Python kernel
 ![Select Kernel](https://github.com/spacemedicinelab/public-wiki/assets/14019905/26e0e4cb-3300-47f8-8000-32e1b9213d49)
 
