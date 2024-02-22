@@ -27,7 +27,7 @@ You will need to go through the menu to like this:
 
 Select Another Kernel... > Python Environments... > `py-11` (Python 3.11.0)
 
-If changing the kernel was successful, you should be able to see the name of the conda environment and its Python version like so:
+If the kernel was changed successfully, you should be able to see the name of the conda environment and its Python version like so:
 
 ![kernel selected](https://github.com/spacemedicinelab/public-wiki/assets/14019905/eccb6cc4-848b-441b-a84b-47ec280285e0)
 
