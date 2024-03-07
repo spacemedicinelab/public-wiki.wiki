@@ -24,6 +24,8 @@ Now you should see the text `(py-11)` in your Terminal like so:
 
 ![activate the new conda environment "py-11"](https://github.com/spacemedicinelab/public-wiki/assets/14019905/5c3d8735-8436-4057-adf1-1c51674c5b1a)
 
+> A list of `conda` commands for future reference (not required for this guide): [conda-cheatsheet.pdf](https://rcweb.dartmouth.edu/Spacelab/linda/conda-cheatsheet.pdf)
+
 ### 4. Install `pip` packages
 Run the following command to install a few packages
 (only available on `pip3` and not `conda`)
