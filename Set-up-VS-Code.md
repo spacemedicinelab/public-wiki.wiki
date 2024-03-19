@@ -3,37 +3,42 @@
 https://code.visualstudio.com/
 
 ### Install Python extensions
-In the Extensions page (left bar, icon looks like 4 squares), search `python`
+In the Extensions page (left sidebar, icon looks like 4 squares), search `python`
 
 ![Search Python in Extensions](https://github.com/spacemedicinelab/public-wiki/assets/14019905/0ce2da81-a2c2-42c2-b3a9-1ff68b5445d8)
 
 Install the first one, which should be the latest official `Python` extension published by Microsoft, also install its extension pack `Pylance`.
 
 ### Install Jupyter Notebook extensions
+Search `Jupyter` in Extensions, install the first one which should also be the official extension pack published by Microsoft.
+This includes 4 extension. 
+
 ![Search Jupyter in Extensions](https://github.com/spacemedicinelab/public-wiki/assets/14019905/82b8523e-f84f-457b-af84-890d47a418b5)
 
-Search `Jupyter` in Extensions, install the first one which should also be the official extension published by Microsoft. This already includes a pack of 4 other extension. 
-
 ### Open project in VS Code
-Go back to the home page or the 1st tab on the left (Explorer), open the project folder (or the folder that contains the `.ipynb` notebook that you are intended to edit/run, create a separate folder if you haven't already):
+Go back to the home page or the 1st tab "Explorer" on the sidebar, open the project folder
+(or the folder containing the `.ipynb` notebook that you are intended to edit/run, create a separate folder if you haven't already):
 
 <img width="597" alt="Use 'Open Folder' to find and open the project folder" src="https://github.com/spacemedicinelab/public-wiki/assets/14019905/ef1a7aa1-d63e-4116-ab43-a72074ef2dd2">
 
 ### Change Python kernel
+Open the py notebook file `.ipynb` and select the python kernel to use (you'll need to do this each time you open a new notebook...)
+
 ![Select Kernel](https://github.com/spacemedicinelab/public-wiki/assets/14019905/26e0e4cb-3300-47f8-8000-32e1b9213d49)
 
 Look for the conda environment (`py-11` or `hbot-dev`) we created in the previous step [Set up Conda Environment](Set-up-Conda-Environment).
-You will need to go through the menu to like this:
+You'll need to go through the menu like so:
 
-Select Another Kernel... > Python Environments... > `py-11` (Python 3.11.0)
+- Select Another Kernel...
+  - Python Environments...
+    - `py-11` (Python 3.11.0)
 
-If the kernel was changed successfully, you should be able to see the name of the conda environment and its Python version like so:
-
-![kernel selected](https://github.com/spacemedicinelab/public-wiki/assets/14019905/eccb6cc4-848b-441b-a84b-47ec280285e0)
-
+If the kernel is changed successfully, you should see the name of the conda environment and its Python version at the top-right.
 
 ### Run Python code blocks
-Now you should be able to run the code by clicking the `⏩ Run All` or ▶️ button in each cell.
+Now you should be able to run the code by clicking the `⏩ Run All` or the ▶️ button in each cell.
+
+![Run All](https://github.com/spacemedicinelab/public-wiki/assets/14019905/eccb6cc4-848b-441b-a84b-47ec280285e0)
 
 The two ▶️ buttons at the top right corner are also useful to know: "run all the code above this point" and "run all the code after this point."
 
