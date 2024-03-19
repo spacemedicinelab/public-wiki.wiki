@@ -9,7 +9,7 @@ Download and install Anaconda: https://www.anaconda.com/download
 Open the Terminal app on your computer, run the following command to create a new conda environment named `py-11` with python 3.11 and a few essential packages pre-installed.
 (Wait a few minutes to download and install everything)
 ```sh
-conda create --name py-11 python==3.11.0 numpy==1.23.5 scipy==1.9.3 notebook==6.5.4 nbconvert=7.10.0 pandas==1.5.3 seaborn==0.11.2
+conda create --name py-11 python==3.11.0 numpy==1.23.5 scipy==1.9.3 notebook==6.5.4 nbconvert=7.10.0 pandas==1.5.3 statsmodels==0.14.0 seaborn==0.11.2
 ```
 > NOTE: the part `--name py-11` can be changed to any name you prefer, e.g. `--name py-7-dev`.
 This is useful for creating new conda environments for projects that are incompatible with Python 3.11 or any of the packages listed above.
