@@ -36,7 +36,7 @@ pip3 install scikit-learn==1.4.1.post1 statannotations==0.5.0
 If you encounter any error, double check if you have the correct conda environment activated--it should say `(py-11)` in your Terminal.
 If not, go back to step 3.
 
-After all packages is installed (all dependencies are resolved, no version conflicts), you should see success messages like below:\
+After all packages is installed (all dependencies are resolved, no version conflicts), you should see the following success message:\
 `Successfully installed scikit-learn-1.4.1.post1 statannotations-0.5.0 ...`
 
 ## Next Step
