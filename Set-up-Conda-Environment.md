@@ -30,16 +30,14 @@ Now you should see the text `(py-11)` in your Terminal like so:
 Run the following command to install a few packages
 (only available on `pip3` and not `conda`)
 ```
-pip3 install statannotations==0.5.0
+pip3 install scikit-learn==1.4.1.post1 statannotations==0.5.0
 ```
 
 If you encounter any error, double check if you have the correct conda environment activated--it should say `(py-11)` in your Terminal.
 If not, go back to step 3.
 
-After all packages is installed (all dependencies are resolved, no version conflicts), you should see the following message in the Terminal:
-```
-Successfully installed statannotations-0.5.0
-```
+After all packages is installed (all dependencies are resolved, no version conflicts), you should see success messages like below:\
+`Successfully installed scikit-learn-1.4.1.post1 statannotations-0.5.0 ...`
 
 ## Next Step
 Now you can proceed to the next step in the wiki: [[Set up VS Code]]
