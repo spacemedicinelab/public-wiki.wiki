@@ -7,11 +7,15 @@ In the Extensions page (left sidebar, icon looks like 4 squares), search `python
 
 ![Search Python in Extensions](https://github.com/spacemedicinelab/public-wiki/assets/14019905/0ce2da81-a2c2-42c2-b3a9-1ff68b5445d8)
 
-Install the first one, which should be the latest official `Python` extension published by Microsoft, also install its extension pack `Pylance`.
+Install the first one, which should be the latest official `Python` extension published by Microsoft.\
+Also install the extension `Pylance`.
+
+![Install "Pylance" extension](https://github.com/spacemedicinelab/public-wiki/assets/14019905/5cadfcd3-3ac4-45c1-83da-b35de325dcc4)
+
 
 ### Install Jupyter Notebook extensions
 Search `Jupyter` in Extensions, install the first one which should also be the official extension pack published by Microsoft.
-This includes 4 extension. 
+This includes 4 extensions.
 
 ![Search Jupyter in Extensions](https://github.com/spacemedicinelab/public-wiki/assets/14019905/82b8523e-f84f-457b-af84-890d47a418b5)
 
@@ -26,14 +30,13 @@ Open the py notebook file `.ipynb` and select the python kernel to use (you'll n
 
 ![Select Kernel](https://github.com/spacemedicinelab/public-wiki/assets/14019905/26e0e4cb-3300-47f8-8000-32e1b9213d49)
 
-Look for the conda environment (`py-11` or `hbot-dev`) we created in the previous step [Set up Conda Environment](Set-up-Conda-Environment).
-You'll need to go through the menu like so:
+Click "Select Kernel" and go through the menu like this:
 
 - Select Another Kernel...
-  - Python Environments...
-    - `py-11` (Python 3.11.0)
+  - **Python Environments**...
+    - `py-11` (Python 3.11.0) ←⎯ _the conda environment (`py-11` or `hbot-dev`) we created in the previous step [Set up Conda Environment](Set-up-Conda-Environment)_
 
-If the kernel is changed successfully, you should see the name of the conda environment and its Python version at the top-right.
+If the kernel is changed successfully, you should see the name of the conda environment and its Python version in place of "Select Kernel".
 
 ### Run Python code blocks
 Now you should be able to run the code by clicking the `⏩ Run All` or the ▶️ button in each cell.
