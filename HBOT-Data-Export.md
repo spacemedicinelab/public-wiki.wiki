@@ -1,12 +1,14 @@
 ## Purpose
-To solve REDCap crashing while exporting too many records, create a REDCap report that selects ONLY the records from the recent `#` months. Then you can export just the data defined this report.
-> NOTE: This report uses the "Date referral received at your unit" for date comparison.
-> If you want to use the field "Date this redcap record was started" instead, you can change the logic to use `[demo_date]`.
+To prevent REDCap from crashing while exporting too many records, you can define a REDCap report that only exports a small set of records. Below is the instructions of creating such report for records from the recent # of months.
+> NOTE: The following instruction uses the `[date_refer]` field for date comparison.
+> To check which field you'd like to use: \
+> `[demo_date]` "Date this redcap record was started" \
+> `[date_refer]` "Date referral received at your unit"
 >
 > <img width="600" alt="image" src="https://github.com/spacemedicinelab/public-wiki/assets/14019905/7c90f600-1353-476a-a23e-a68ee2b4169c">
 
 ## Instructions
-### Export selected instruments only
+### Create new report with selected instruments
 In the page **Data Exports, Reports, and Stats**, instead of exporting all data, click `Make custom selections`:
 
 <img width="899" alt="click `Make custom selections`" src="https://github.com/spacemedicinelab/public-wiki/assets/14019905/22bcbcc9-edfe-4c34-8f93-e2462e13f885">
