@@ -1,5 +1,5 @@
 ## Purpose
-To prevent REDCap from crashing while exporting too many records, you can define a REDCap report that only exports a smaller set of records. Below is the instructions to create such report for records from the recent # of months.
+To prevent REDCap from crashing while exporting too many records, you can define a REDCap report that only exports a subset of the records. Below is the instructions to create such report for records from the last # months.
 > NOTE: The following instruction uses the `[date_refer]` field for date comparison.
 > To check which field you'd like to use: \
 > `[demo_date]` "Date this redcap record was started" \
