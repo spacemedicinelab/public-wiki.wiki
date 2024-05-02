@@ -28,14 +28,15 @@ Give the report a name, then scroll all the way down... until you find `STEP 3`,
 <img width="899" alt="click `Use advanced logic`" src="https://github.com/spacemedicinelab/public-wiki/assets/14019905/0e24151e-1edb-4477-8656-58ca8f97061d">
 
 It should bring up a text box where you can input the following REDCap logic.
-It filters out all the records of a referral date within the recent 1 year, so you should be able to keep using the same report for future quarterly data exports. If it's still too big for REDCap to handle you can change the `< 1` to `< 0.75` (9 months) or `< 0.5` (6 months), etc.
-
+Copy and paste the logic below into the text box.
 ```
 [date_refer]<>'' AND datediff([date_refer], 'today', 'y') < 1
 ```
+> This logic assumes that a referral date has been entered for ALL patients.
+> If you want to use "Date this redcap record was started" instead, change _both_ of the `[date_refer]` to `[demo_date]`.
 
-> This logic assumes that date of referral has been entered for all patients.
-> If you want to change the logic to use "Date this redcap record was started" instead, change _both_ of the `[date_refer]` in the logic above to `[demo_date]`.
+This filters out all the records of a referral date within the recent 1 year, so you should be able to REUSE the same report for future quarterly data exports.
+If it's still too big for REDCap to handle you can change `< 1` to `< 0.75` (12 months is 1 year, 0.75 is 9 months, etc.)
 
 
 ### Save the report
