@@ -1,5 +1,5 @@
 ## Purpose
-To prevent REDCap from crashing while exporting too many records, you can define a REDCap report that only exports a small set of records. Below is the instructions of creating such report for records from the recent # of months.
+To prevent REDCap from crashing while exporting too many records, you can define a REDCap report that only exports a smaller set of records. Below is the instructions to create such report for records from the recent # of months.
 > NOTE: The following instruction uses the `[date_refer]` field for date comparison.
 > To check which field you'd like to use: \
 > `[demo_date]` "Date this redcap record was started" \
@@ -14,8 +14,8 @@ In the page **Data Exports, Reports, and Stats**, instead of exporting all data,
 <img width="899" alt="click `Make custom selections`" src="https://github.com/spacemedicinelab/public-wiki/assets/14019905/22bcbcc9-edfe-4c34-8f93-e2462e13f885">
 
 
-_Hold `shift`_ and select the first 4 instruments, then do `Export Data`.\
-If it's still too big for REDCap to export, click `+ Create report` and continue the steps below.
+_Hold `shift`_ and select the first 4 instruments, then click `+ Create report`
+(add more instruments e.g. "Thirty Day Followup" if your center collects them)
 
 <img width="899" alt="_Hold `shift` and select the first 4 instruments" src="https://github.com/spacemedicinelab/public-wiki/assets/14019905/45f49441-b602-4c1c-bc30-a7180f2c4589">
 
