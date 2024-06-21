@@ -26,7 +26,6 @@ Followup Surveys
 - Hyperbaric Visual Change Questionnaire
 - UK-specific Measures
 - Carbon Monoxide Followup Surveys
-> ⚠️ Note that the 30-day Followup survey is not yet supported as it contains a few outcome measures. If you'd like to enable that as a survey, please contact us.
 
 #### Questionnaires not supported
 Some questionnaires contain clinical fields and are therefore hidden in the surveys. It includes but not limited to:
