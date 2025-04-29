@@ -1,4 +1,4 @@
-This guide will help you set up the offline PATH (Psychological Assessment Tool for Humans) program, also known as VSS (Virtual Simulation System) or NASA Expedition-APPP, using Docker on your macOS machine.
+This guide will help you set up the offline PATH program, also known as VSS or NASA Expedition-APPP, using Docker on your macOS machine.
 
 # Table of Contents
 - [Prerequisites](#Prerequisites)
