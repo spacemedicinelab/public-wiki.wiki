@@ -277,7 +277,7 @@ If you encounter errors when accessing phpMyAdmin:
 </details>
 
 <details>
-<summary><b> </b></summary>
+<summary><b>Fixing Web Application Issues</b></summary>
 If you encounter errors related to country lists or reCAPTCHA in the web application:
 
 📺 Watch the video:
