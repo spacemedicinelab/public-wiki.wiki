@@ -232,31 +232,8 @@ If you see a warning about the APCu extension, it indicates that there may be an
 <details>
 <summary><b>Handling phpMyAdmin Errors </b></summary>
 
-📺 Watch the video:
-
-[Handling phpMyAdmin Errors](https://rcweb.dartmouth.edu/Spacelab/Suwen/path_instruction/Handling_phpMyAdmin_Errors.mp4)
-
 If you encounter errors when accessing phpMyAdmin:
 
-1. Modify the `.env` File
-   - Open the `.env` file in Visual Studio Code.
-   - Find and change:
-     ```
-     PMA_USER=root
-     PMA_PASSWORD=${MYSQL_ROOT_PASSWORD}
-     ```
-   - To:
-     ```
-     PMA_USER=${DB_USERNAME}
-     PMA_PASSWORD=${DB_PASSWORD}
-     ```
-   - **Save the file (Command + S).**
-   - In Terminal (make sure you're in the project directory), run
-     ```
-     docker-compose restart phpmyadmin
-     ```
-
-2. If errors Persist
    - In Terminal, run these commands:
      ```
      docker stop poi_dev_phpmyadmin
@@ -267,8 +244,6 @@ If you encounter errors when accessing phpMyAdmin:
      docker run -d --name poi_dev_phpmyadmin \
      --network poi_dev_poi_network \
      -e PMA_HOST=db \
-     -e PMA_USER=user \
-     -e PMA_PASSWORD=pass \
      -p 8080:80 \
      phpmyadmin/phpmyadmin
      ```
