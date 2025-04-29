@@ -232,8 +232,6 @@ If you see a warning about the APCu extension, it indicates that there may be an
 <details>
 <summary><b>Handling phpMyAdmin Errors </b></summary>
 
-If you encounter errors when accessing phpMyAdmin:
-
    - In Terminal, run these commands:
      ```
      docker stop poi_dev_phpmyadmin
