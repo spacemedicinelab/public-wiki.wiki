@@ -8,9 +8,9 @@ This guide will help you set up the offline PATH program, also known as VSS or N
 - [Install PHP](#Install-PHP)
   - [Troubleshooting: APCu Extension Warning](#Troubleshooting-APCu-Extension-Warning)
 - [Setting Up psych-on-ice-php](#Setting-Up-psych-on-ice-php)
-  - [Handling phpMyAdmin Errors](#Handling-phpMyAdmin-Errors)
   - [Fixing Web Application Issues](#Fixing-Web-Application-Issues)
 - [Installing Dependencies and Starting Docker](#Installing-Dependencies-and-Starting-Docker)
+  - [Handling phpMyAdmin Errors](#Handling-phpMyAdmin-Errors)
 - [Accessing the PATH Program](#Accessing-the-PATH-Program)
 
 
@@ -230,24 +230,6 @@ If you see a warning about the APCu extension, it indicates that there may be an
    - **Press Command + S to save the file.**
 
 <details>
-<summary><b>Handling phpMyAdmin Errors </b></summary>
-
-   - In Terminal, run these commands:
-     ```
-     docker stop poi_dev_phpmyadmin
-     docker rm poi_dev_phpmyadmin
-     ```
-   - Then create a new container:
-     ```
-     docker run -d --name poi_dev_phpmyadmin \
-     --network poi_dev_poi_network \
-     -e PMA_HOST=db \
-     -p 8080:80 \
-     phpmyadmin/phpmyadmin
-     ```
-</details>
-
-<details>
 <summary><b>Fixing Web Application Issues</b></summary>
 If you encounter errors related to country lists or reCAPTCHA in the web application:
 
@@ -346,7 +328,7 @@ echo file_get_contents($site_url."/public/countries", false, stream_context_crea
 
 [Restart the Docker Compose](https://rcweb.dartmouth.edu/Spacelab/Suwen/path_instruction/restart_the_docker_compose.mp4)
 
-1. Navigate to the Project Directory
+1. **Navigate to the Project Directory**
    - Open Terminal (press Command (⌘) + Space, type "Terminal", press Enter).
    - Type:
    ```
@@ -354,7 +336,7 @@ echo file_get_contents($site_url."/public/countries", false, stream_context_crea
    ```
    - Replace `/path/to/your/project` with your actual project path.
 
-2. Install Node.js (if needed)
+2. **Install Node.js (if needed)**
    - Check if Node.js is already installed by running the following code in Terminal:
      ```
      node -v
@@ -370,7 +352,7 @@ echo file_get_contents($site_url."/public/countries", false, stream_context_crea
      npm -v
      ```
 
-3. Install Project Dependencies
+3. **Install Project Dependencies**
    - In Terminal, ensure you're in the project directory.
    - Run these commands
      ```
@@ -379,7 +361,7 @@ echo file_get_contents($site_url."/public/countries", false, stream_context_crea
      ```
    - Wait for the installations to complete.
 
-4. Start Docker Containers
+4. **Start Docker Containers**
    - Ensure Docker Desktop is running (check for the whale icon in the menu bar).
    - In Terminal, ensure you're in the project directory.
    - Run
@@ -388,16 +370,32 @@ echo file_get_contents($site_url."/public/countries", false, stream_context_crea
      ```
    - Wait for all containers to start.
 
-5. Check Startup Logs
+5. **Check Startup Logs**
    - In Terminal, run:
      ```
      docker-compose logs -f
      ```
    - Press Control + C when you want to stop viewing the logs.
 
-6. Wait patiently for 15-30 minutes
+6. **Wait patiently for 15-30 minutes**
    - The first startup can take considerable time as Docker downloads and builds all necessary components.
    - Do not close Terminal or Docker Desktop during this time.
+
+7. **Handling phpMyAdmin SQL Database issues **
+
+   - In Terminal, run these commands:
+     ```
+     docker stop poi_dev_phpmyadmin
+     docker rm poi_dev_phpmyadmin
+     ```
+   - Then create a new container:
+     ```
+     docker run -d --name poi_dev_phpmyadmin \
+     --network poi_dev_poi_network \
+     -e PMA_HOST=db \
+     -p 8080:80 \
+     phpmyadmin/phpmyadmin
+     ```
 
 # Accessing the PATH Program
 Once all services are running:
