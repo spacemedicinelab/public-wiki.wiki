@@ -404,4 +404,4 @@ Once all services are running:
 3. You should see the PATH / VSS / NASA Expedition-APPP login screen
 4. Log in with your credentials or create a new account
 
-**Security Note:**If you are using a shared computer, please remember to log out after each session to protect your personal information.
+**Security Note**: If you are using a shared computer, please remember to log out after each session to protect your personal information.
