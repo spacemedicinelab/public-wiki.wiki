@@ -425,5 +425,5 @@ Once all services are running:
 4. Log in with your credentials or create a new account
 ><img width="1318" alt="image" src="https://github.com/user-attachments/assets/0f9985b9-e048-4cea-9022-cd60b45e7bb6" />
 
-**Security Note:** If you are using a shared computer, please remember to log out after each session to protect your personal information.
+**<mark>Security Note: If you are using a shared computer, please remember to log out after each session to protect your personal information.</mark>**
 
