@@ -381,7 +381,7 @@ echo file_get_contents($site_url."/public/countries", false, stream_context_crea
    - The first startup can take considerable time as Docker downloads and builds all necessary components.
    - Do not close Terminal or Docker Desktop during this time.
 
-7. **Handling phpMyAdmin SQL Database issues **
+7. **Handling phpMyAdmin SQL Database issues**
 
    - In Terminal, run these commands:
      ```
