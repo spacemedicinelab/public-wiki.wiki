@@ -387,6 +387,11 @@ If you encounter errors related to country lists or reCAPTCHA:
    - Do not close Command Prompt or Docker Desktop during this time.
 
 9. **Handling phpMyAdmin Database Issues**
+
+📺 Watch the video:
+
+[Create a new container for phpMyAdmin](https://rcweb.dartmouth.edu/Spacelab/Suwen/path_instruction/windows/phpmyadmin.mp4)
+
    - Open Command Prompt.
    - Stop and remove the current phpMyAdmin container:
      ```
