@@ -1,6 +1,8 @@
 This guide will help you set up the offline PATH program, also known as VSS or NASA Expedition-APPP, using Docker on your macOS machine.
 
 # Table of Contents
+Please completely follow the steps, **<mark>except for the "Fixing Web Application Issues" section</mark>**. The Web Application Issues have already been fixed in the provided psych-on-ice-php package.
+
 - [Prerequisites](#Prerequisites)
   - [Visual Studio Code](#Visual-Studio-Code)
   - [Docker Desktop (macOS)](#Docker-Desktop-on-macOS)
