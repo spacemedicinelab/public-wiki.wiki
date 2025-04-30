@@ -400,12 +400,15 @@ echo file_get_contents($site_url."/public/countries", false, stream_context_crea
      -p 8080:80 \
      phpmyadmin/phpmyadmin
      ```
+     ><img width="1264" alt="image" src="https://github.com/user-attachments/assets/54aad1d3-6db1-4e67-8429-934033e5a0f3" />
 
 # Accessing the PATH Program
 Once all services are running:
 1. Open your web browser (Safari, Chrome, Firefox, etc.)
 2. Navigate to: http://localhost:8000/account/login.php (or the port you specified in your .env file)
 3. You should see the PATH / VSS / NASA Expedition-APPP login screen
+   ><img width="1233" alt="image" src="https://github.com/user-attachments/assets/7fb19a00-482a-4410-b5bf-c00dc0e4508a" />
+
 4. Log in with your credentials or create a new account
 
-**Security Note**: If you are using a shared computer, please remember to log out after each session to protect your personal information.
+**<mark>Security Note: If you are using a shared computer, please remember to log out after each session to protect your personal information.</mark>**
