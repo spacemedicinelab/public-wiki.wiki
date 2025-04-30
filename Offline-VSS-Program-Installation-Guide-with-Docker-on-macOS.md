@@ -383,6 +383,10 @@ echo file_get_contents($site_url."/public/countries", false, stream_context_crea
 
 7. **Handling phpMyAdmin SQL Database issues**
 
+📺 Watch the video:
+
+[create new container for phpMyAdmin](https://rcweb.dartmouth.edu/Spacelab/Suwen/path_instruction/phpmyadmin.mp4)
+
    - In Terminal, run these commands:
      ```
      docker stop poi_dev_phpmyadmin
