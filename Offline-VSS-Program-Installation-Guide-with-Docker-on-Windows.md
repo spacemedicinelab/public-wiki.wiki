@@ -8,9 +8,8 @@ This guide will help you set up the offline PATH program, also known as VSS or N
 - [Install PHP on Windows](#Install-PHP-on-Windows)
 - [Setting Up psych-on-ice-php](#Setting-Up-psych-on-ice-php)
   - [Setup the Project](#Setup-the-Project)
-  - [Handling phpMyAdmin Errors](#Handling-phpMyAdmin-Errors)
-  - [Fixing Web Application Issues](#Fixing-Web-Application-Issues)
 - [Install Dependencies and Start Docker](#Install-Dependencies-and-Start-Docker)
+  - [Handling phpMyAdmin SQL Database Errors](#Handling-phpMyAdmin-Errors)
 - [Accessing the PATH Program](#Accessing-the-PATH-Program)
 
 # Prerequisites
@@ -135,27 +134,12 @@ Before starting, ensure you have the following installed:
 
 [Setup psych-on-ice-php](https://rcweb.dartmouth.edu/Spacelab/Suwen/path_instruction/windows/download_path_package.mp4)
 
-### Setup the Project
-- Open Visual Studio Code.
-- Click on "File" > "Open Folder".
-- Navigate to and select your project folder.
-- Click "Select Folder" to open the project.
-
-### Configure Environment Variables
-1. **Create .env file**
-   - In Visual Studio Code, locate the `.env.example` file.
-   - Right-click on it and select "Copy".
-   - Right-click in the same directory and select "Paste".
-   - Rename the new file to `.env`.
-     ><img width="796" alt="image" src="https://github.com/user-attachments/assets/9183b43f-007c-4a95-8d28-f11267915bb6" />
-
-   - Open the Command Prompt (Windows key + R, type "cmd", click "OK").
-   - Check if ports 80 and 3306 are free by typing:
-     ```
-     netstat -ano | findstr :80
-     netstat -ano | findstr :3306
-     ```
-     ><img width="1021" alt="image" src="https://github.com/user-attachments/assets/350fd8c3-c685-4977-a67d-493232ecda1e" />
+1. Check if ports 80 and 3306 are free by typing:
+   ```
+   netstat -ano | findstr :80
+   netstat -ano | findstr :3306
+   ```
+   ><img width="1021" alt="image" src="https://github.com/user-attachments/assets/350fd8c3-c685-4977-a67d-493232ecda1e" />
 
    - If ports are occupied, open the `.env` file in Visual Studio Code and update:
      ```
@@ -165,180 +149,6 @@ Before starting, ensure you have the following installed:
      ```
    - **Press Ctrl+S to save the file.**
 
-2. **Copy and modify config file**
-   - In Visual Studio Code, folder config, locate the `env_example.php` file.
-   - Right-click on it and select "Copy".
-   - Right-click in the same directory and select "Paste".
-   - Rename the new file to `env.php`.
-     ><img width="800" alt="image" src="https://github.com/user-attachments/assets/755648b4-57de-45de-9e51-34b169c967c3" />
-
-3. **Downgrade Xdebug in dev_Dockerfile**
-   - In Visual Studio Code, navigate to `./.docker/docker-web/dev_Dockerfile`.
-   - Locate the xdebug installation section.
-   - Replace it with:
-     ```
-     RUN yes | pecl install xdebug-2.9.8 \
-         && echo "zend_extension=$(find /usr/local/lib/php/extensions/ -name xdebug.so)" > /usr/local/etc/php/conf.d/xdebug.ini \
-         && docker-php-ext-enable xdebug \
-         && echo "xdebug.mode = debug,profile,trace" >> /usr/local/etc/php/conf.d/xdebug.ini \
-         && echo "xdebug.start_with_request = yes" >> /usr/local/etc/php/conf.d/xdebug.ini \
-         && echo "xdebug.discover_client_host = 0" >> /usr/local/etc/php/conf.d/xdebug.ini \
-         && echo "xdebug.client_port = 9003" >> /usr/local/etc/php/conf.d/xdebug.ini \
-         && echo "xdebug.client_host=host.docker.internal" >> /usr/local/etc/php/conf.d/xdebug.ini
-     ```
-     ><img width="799" alt="image" src="https://github.com/user-attachments/assets/b28f55b4-cd38-430f-9944-f1dbe4ac2983" />
-
-   - **Press Ctrl+S to save the file.**
-
-<details>
-<summary><b>Handling phpMyAdmin Errors </b></summary>
-
-📺 Watch the video:
-
-[Handling phpMyAdmin Errors](https://rcweb.dartmouth.edu/Spacelab/Suwen/path_instruction/windows/phpadmin_fix.mp4)
-
-1. **Modify the `.env` File**
-   - Open the `.env` file in Visual Studio Code
-   - Find and change:
-     ```
-     PMA_USER=root
-     PMA_PASSWORD=${MYSQL_ROOT_PASSWORD}
-     ```
-   - To:
-     ```
-     PMA_USER=${DB_USERNAME}
-     PMA_PASSWORD=${DB_PASSWORD}
-     ```
-     ><img width="798" alt="image" src="https://github.com/user-attachments/assets/19f1f27f-8f27-4494-b9d6-7377abd2ed7c" />
-
-   - Save the file (Ctrl+S).
-   - Right-click on your project folder.
-   - Select "Open in Terminal" from the context menu (this will open Command Prompt directly in your project directory).
-     ><img width="291" alt="image" src="https://github.com/user-attachments/assets/f98efb78-32e4-4c80-a301-28ce05fcfbff" />
-
-   - Restart container by typing:
-     ```
-     docker-compose restart phpmyadmin
-     ```
-
-2. **If errors persist**
-   - Open Command Prompt.
-   - Stop and remove the current phpMyAdmin container:
-     ```
-     docker stop poi_dev_phpmyadmin
-     docker rm poi_dev_phpmyadmin
-     ```
-   - Create a new container with explicit parameters:
-     - If using **Command Prompt** (cmd.exe), then type:
-       ```bash
-       docker run -d --name poi_dev_phpmyadmin ^
-       --network poi_dev_poi_network ^
-       -e PMA_HOST=db ^
-       -e PMA_USER=user ^
-       -e PMA_PASSWORD=pass ^
-       -p 8080:80 ^
-       phpmyadmin/phpmyadmin
-       ```
-     - If using **PowerShell**, then type:
-       ```bash
-       docker run -d --name poi_dev_phpmyadmin `
-       --network poi_dev_poi_network `
-       -e PMA_HOST=db `
-       -e PMA_USER=user `
-       -e PMA_PASSWORD=pass `
-       -p 8080:80 `
-       phpmyadmin/phpmyadmin
-       ```
-
-</details>
-
-<details>
-<summary><b>Fixing Web Application Issues </b></summary>
-If you encounter errors related to country lists or reCAPTCHA:
-
-📺 Watch the video:
-
-[Fixing Web Application Issues](https://rcweb.dartmouth.edu/Spacelab/Suwen/path_instruction/windows/fix_country_reCAPTCHA.mp4)
-
-
-1. **Replace country list retrieval code** (around line 180):
-   - In Visual Studio Code, open the project folder.
-   - Navigate to the "account" folder in your project directory.
-   - Open the file "signup.php" (double-click on it in the file explorer panel).
-   - Scroll down to locate the country list code (around line 180).
-   - Replace this code:
-     ```php
-     <!-- add the countries form group -->
-     <?php
-     $site_url = (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on' ? "https" : "http")."://".$_SERVER['HTTP_HOST'];
-     $arrContextOptions=array(
-         "ssl"=>array(
-             "verify_peer"=>false,
-             "verify_peer_name"=>false,
-         ),
-     );
-     echo file_get_contents($site_url."/public/countries", false, stream_context_create($arrContextOptions))
-     ?>
-     ```
-   - With this new code:
-     ```php
-     <!-- add the countries form group -->
-     <div class="form-group">
-         <select name="country">
-             <option value="">Select your country</option>
-             <option value="US">United States</option>
-             <option value="GB">United Kingdom</option>
-             <option value="CA">Canada</option>
-             <option value="AU">Australia</option>
-             <option value="CN">China</option>
-             <option value="JP">Japan</option>
-             <option value="IN">India</option>
-             <option value="DE">Germany</option>
-             <option value="FR">France</option>
-             <option value="BR">Brazil</option>
-             <option value="RU">Russia</option>
-             <option value="KR">South Korea</option>
-             <option value="IT">Italy</option>
-             <option value="ES">Spain</option>
-             <option value="MX">Mexico</option>
-             <option value="ID">Indonesia</option>
-             <option value="NL">Netherlands</option>
-             <option value="SA">Saudi Arabia</option>
-             <option value="CH">Switzerland</option>
-             <option value="AR">Argentina</option>
-             <option value="SE">Sweden</option>
-             <option value="PL">Poland</option>
-             <option value="BE">Belgium</option>
-             <option value="NO">Norway</option>
-             <option value="AT">Austria</option>
-             <option value="IL">Israel</option>
-             <option value="DK">Denmark</option>
-             <option value="SG">Singapore</option>
-             <option value="ZA">South Africa</option>
-         </select>
-     </div>
-     </div>
-     ```
-   - **Press Ctrl+S to save the file.**
-
-2. **Replace reCAPTCHA code** (around line 190):
-   - In the same file (`account/signup.php`) where you replaced the country list code.
-   - Scroll down slightly to locate the reCAPTCHA code (around line 190).
-   - Replace this code:
-     ```php
-     <?php if (!empty($_ENV['reCaptcha_key']) && $_ENV['APP_ENV']!='development' && is_connected() && domain_check()): ?>
-         <div class="g-recaptcha form-group" data-sitekey="<?php echo $_ENV['reCaptcha_key']; ?>"></div>
-         <script type="text/javascript" src="https://www.google.com/recaptcha/api.js?hl=en"></script>
-     <?php endif ?>
-     ```
-   - With this new code:
-     ```php
-     <?php /* reCAPTCHA temporarily disabled for development */ ?>
-     ```
-   - Press Ctrl+S to save the file.
-   - The signup form should now work without requiring reCAPTCHA verification.
-
-</details>
 
 # Install Dependencies and Start Docker
 
@@ -448,6 +258,30 @@ If you encounter errors related to country lists or reCAPTCHA:
    - The first startup can take considerable time as Docker downloads and builds all necessary components.
    - Do not close Command Prompt or Docker Desktop during this time.
 
+9. **Handling phpMyAdmin SQLDataBase Issues**
+   - Open Command Prompt.
+   - Stop and remove the current phpMyAdmin container:
+     ```
+     docker stop poi_dev_phpmyadmin
+     docker rm poi_dev_phpmyadmin
+     ```
+   - Create a new container with explicit parameters:
+     - If using **Command Prompt** (cmd.exe), then type:
+       ```bash
+       docker run -d --name poi_dev_phpmyadmin ^
+       --network poi_dev_poi_network ^
+       -e PMA_HOST=db ^
+       -p 8080:80 ^
+       phpmyadmin/phpmyadmin
+       ```
+     - If using **PowerShell**, then type:
+       ```bash
+       docker run -d --name poi_dev_phpmyadmin `
+       --network poi_dev_poi_network `
+       -e PMA_HOST=db `
+       -p 8080:80 `
+       phpmyadmin/phpmyadmin
+       ```
 
 # Accessing the PATH Program
 
