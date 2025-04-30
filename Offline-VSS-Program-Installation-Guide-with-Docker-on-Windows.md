@@ -10,7 +10,7 @@ This guide will help you set up the offline PATH program, also known as VSS or N
   - [Setup the Project](#Setup-the-Project)
   - [Fixing Web Application Issues](#Fixing-Web-Application-Issues)
 - [Install Dependencies and Start Docker](#Install-Dependencies-and-Start-Docker)
-  - [Handling phpMyAdmin Errors](#Handling-phpMyAdmin-Errors)
+  - [Handling phpMyAdmin Database issues](#Handling-phpMyAdmin-Errors)
 - [Accessing the PATH Program](#Accessing-the-PATH-Program)
 
 # Prerequisites
