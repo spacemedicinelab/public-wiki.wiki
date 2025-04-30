@@ -9,7 +9,6 @@ Please completely follow the steps, **<mark>except for the "Fixing Web Applicati
   - [Docker Desktop (Windows)](#Docker-Desktop-Windows)
 - [Install PHP on Windows](#Install-PHP-on-Windows)
 - [Setting Up psych-on-ice-php](#Setting-Up-psych-on-ice-php)
-  - [Setup the Project](#Setup-the-Project)
   - [Fixing Web Application Issues](#Fixing-Web-Application-Issues)
 - [Install Dependencies and Start Docker](#Install-Dependencies-and-Start-Docker)
   - [Handling phpMyAdmin Database issues](#Handling-phpMyAdmin-Errors)
