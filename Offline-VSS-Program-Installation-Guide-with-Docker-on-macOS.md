@@ -23,7 +23,7 @@ Before starting, ensure you have the following installed:
 3. Follow the installation prompts, accepting default settings.
 
 ## Docker Desktop on macOS
-1. Download Docker Desktop
+1. **Download Docker Desktop**
    - Visit the [Docker Desktop website](https://www.docker.com/products/docker-desktop/).
    - Create a user account on the website.
    - **Download Docker Desktop for macOS**:
@@ -50,15 +50,15 @@ Before starting, ensure you have the following installed:
 
 [install Homebrew](https://rcweb.dartmouth.edu/Spacelab/Suwen/path_instruction/Homebrew.mp4)
 
-1. Open Terminal (press Command (⌘) + Space, type "Terminal", press Enter).
-2. Paste the following command and press Enter:
+1. **Open Terminal (press Command (⌘) + Space, type "Terminal", press Enter).**
+2. **Paste the following command and press Enter:**
    ```bash
    /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
    ```
-3. Follow the on-screen instructions and enter your password when prompted.
+3. **Follow the on-screen instructions and enter your password when prompted.**
    ><img width="560" alt="Homebrew installation" src="https://github.com/user-attachments/assets/c5d3c9a8-a7b2-47a8-b875-1ea81a94829a" />
 
-4. Verify Homebrew installation:
+4. **Verify Homebrew installation:**
    ```bash
    brew --version
    ```
@@ -71,7 +71,7 @@ Before starting, ensure you have the following installed:
 
 [Install PHP](https://rcweb.dartmouth.edu/Spacelab/Suwen/path_instruction/Install_PHP.mp4)
 
-1. Install PHP 7.3
+1. **Install PHP 7.3**
    - In Terminal, run the following commands:
      ```
      brew tap shivammathur/php
@@ -83,7 +83,7 @@ Before starting, ensure you have the following installed:
      ```
      ><img width="560" alt="PHP installation path" src="https://github.com/user-attachments/assets/a42b21cf-c220-41ff-9889-d876916aa8fb" />
 
-3. Add PHP to PATH:
+**2. Add PHP to PATH:**
    - Open your shell configuration file:
      ```
      nano ~/.zshrc
@@ -101,7 +101,7 @@ Before starting, ensure you have the following installed:
      source ~/.zshrc
      ```
 
-4. Verify PHP installation
+**3. Verify PHP installation**
    - In Terminal, run
      ```
      php -v
@@ -116,29 +116,29 @@ If you see a warning about the APCu extension, it indicates that there may be an
 
 ><img width="560" alt="APCu warning" src="https://github.com/user-attachments/assets/755f36bb-3717-48eb-891b-2ef79656787f" /> 
 
-1. Configure PCRE2 in terminal:
+1. **Configure PCRE2 in terminal:**
    ```
    brew unlink pcre2  
    brew link pcre2   
    ```
 
-2. Install APCu in terminal:
+2. **Install APCu in terminal:**
    ```bash
    CPPFLAGS="-I/opt/homebrew/include" LDFLAGS="-L/opt/homebrew/lib" pecl install apcu
    ```
 
-3. Restart PHP Service in terminal:
+3. **Restart PHP Service in terminal:**
    ```
    brew services restart php@7.3
    ```
 
-4. Verify APCu Installation in terminal:
+4. **Verify APCu Installation in terminal:**
    ```
    php -m | grep apcu
    ```
    ><img width="560" alt="APCu verification" src="https://github.com/user-attachments/assets/a91cd24c-1bf7-4762-90d8-72766db49e69" />
 
-5. If APCu is still not loading:
+5. **If APCu is still not loading:**
    - Find the location for your php.ini file by typing the following code in terminal:
      ```
      php --ini
@@ -176,7 +176,7 @@ If you see a warning about the APCu extension, it indicates that there may be an
    - Click "Select Folder" to open the project.
 
 ### Configure Environment Variables
-1. Create .env file
+1. **Create .env file**
    - In Visual Studio Code, locate the `.env.example` file.
    - Right-click on it and select "Copy".
    - Right-click in the same directory and select "Paste".
@@ -205,7 +205,7 @@ If you see a warning about the APCu extension, it indicates that there may be an
      ```
    - **Press Command + S to save the file.**
 
-2. Copy and modify config file
+2. **Copy and modify config file**
    - Right-click on your project folder in VS Code.
    - Select "Open in Terminal".
    - Run this command:
@@ -213,7 +213,7 @@ If you see a warning about the APCu extension, it indicates that there may be an
      cp config/env_example.php config/env.php
      ```
    
-3. Downgrade Xdebug in dev_Dockerfile
+3. **Downgrade Xdebug in dev_Dockerfile**
    - In Visual Studio Code, navigate to `./.docker/docker-web/dev_Dockerfile`.
    - Locate the xdebug installation section.
    - Replace it with:
@@ -237,7 +237,7 @@ If you encounter errors related to country lists or reCAPTCHA in the web applica
 
 [Replace problematic sections](https://rcweb.dartmouth.edu/Spacelab/Suwen/path_instruction/Replace_problematic_sections.mp4)
 
-1. Replace the country list retrieval code (around line 180)
+1. **Replace the country list retrieval code (around line 180)**
    - In Visual Studio Code, open the project folder.
    - Navigate to the "account" folder in your project directory.
    - Open the file "signup.php" (double-click on it in the file explorer panel).
@@ -299,7 +299,7 @@ echo file_get_contents($site_url."/public/countries", false, stream_context_crea
 ```
    - **Press Command + S to save the file.**
 
-2. Replace the reCAPTCHA code
+2. **Replace the reCAPTCHA code**
    - In the same file (account/signup.php) where you replaced the country list code.
    - Scroll down slightly to locate the reCAPTCHA code (around line 190).
    - Replace this code:
