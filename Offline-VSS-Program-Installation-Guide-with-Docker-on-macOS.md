@@ -208,12 +208,11 @@ If you see a warning about the APCu extension, it indicates that there may be an
    - **Press Command + S to save the file.**
 
 2. **Copy and modify config file**
-   - Right-click on your project folder in VS Code.
-   - Select "Open in Terminal".
-   - Run this command:
-     ```
-     cp config/env_example.php config/env.php
-     ```
+   Create env.php:
+   - In Visual Studio Code, locate the example_env.php in folder config.
+   - Right-click on it and select "Copy".
+   - Right-click in the same directory and select "Paste".
+   - Rename the new file to `env.php`.
    
 3. **Downgrade Xdebug in dev_Dockerfile**
    - In Visual Studio Code, navigate to `./.docker/docker-web/dev_Dockerfile`.
