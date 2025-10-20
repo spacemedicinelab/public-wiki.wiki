@@ -4,8 +4,34 @@
 **Last Updated Version:** 31ddffb0\
 **WAHTS device for Montreal:** E0010036 (ChaFileSystem dolphin_6 and Firmware 2025-10-17_dolphin_7 installed)
 
+## Turning On and Preparing the WAHTS Headset
 
-## 1. Preparation
+### 1. Power On (Shipping Switch)
+Each **WAHTS headset** has a **shipping switch** located inside the **right (red) ear cup**.  
+<img width="589" height="306" alt="image" src="https://github.com/user-attachments/assets/89bf889d-9628-4813-9163-5f2bc7edd7c8" />
+
+- Slide the switch **to the right** to **turn the WAHTS on**. 
+- Slide the switch **to the left** to **disconnect the battery** (used only for long-term storage or shipping).  
+- Once the WAHTS is turned on, the shipping switch should remain in the on position. The WAHTS only needs to be turned off prior to shipping.
+
+### Charging the WAHTS
+<img width="439" height="309" alt="image" src="https://github.com/user-attachments/assets/c0fcd3db-ba9a-44a2-a52d-9a155fd1d78c" />
+
+1. Plug the **micro-USB charger** into the **port located on the left (blue) ear cup**, and connect to a wall charger.  
+2. Ensure the **shipping switch is ON** while charging — the WAHTS will **not charge** if the switch is off.  
+3. The **micro-USB cable has a specific orientation** — insert carefully to avoid damaging the port.  
+4. The headset has **no LED indicator** for charging status or completion.  
+5. A **2–3 hour charge** is typically sufficient for a full battery.  
+6. Battery levels can later be checked through **CHAMI** or **TabSINT Admin View → Setup → WAHTS**.  
+
+### Sleep and Wake Behavior
+The WAHTS will enter a low-power idle state automatically after 15 minutes of inactivity. Bluetooth communication with the WAHTS is impossible in the idle state.
+
+To wake the WAHTS from idle, tap the blue ear cup robustly. This will activate the “shake-to-wake” feature. Looking closely through the black cloth inside the blue ear cup, flashing green and blue lights will be visible after the headset has booted up and is ready for operation.
+
+
+## 2. Preparation
+
 ### Tablet Setup
 - **Tablet Password:** `0000`
 - Unlock the tablet and **swipe up** from the blank screen to display all applications.
@@ -15,35 +41,23 @@
 ### Battery Checks
 Before beginning any test session, ensure both the **tablet** and **headset** batteries are fully charged.
 
-#### Tablet Battery
-- View the **battery icon** in the **upper right corner** of the screen.
-- Confirm it is fully charged (full green bar).
+#### - Tablet Battery
+1. View the **battery icon** in the **upper right corner** of the screen.
+2. Confirm it is fully charged (full green bar).
 
-#### Headset Battery (WAHTS)
+#### - Headset Battery (WAHTS)
 1. In **Admin View**, select **Setup**.  
 2. Navigate to the **WAHTS** section.  
 3. Confirm that the **preferred headset** listed under *Preferred* is the one you intend to use.  
-   - If not, click **Remove**, then **Connect**, and select the desired headset from the **Devices** list.  
+   - If not, click **Remove**, then **Connect**, and select the **serial number of the headset** you wish to connect.  
 4. The **battery level** for the WAHTS headset will be displayed once connected.  
    - Charge the headset **overnight if needed**, but **avoid charging for more than two consecutive nights**.  
    - Low battery can cause **errors** during testing.
-#### Tablet Battery
-- View the **battery icon** in the **upper right corner** of the screen.
-- Confirm it is fully charged (full green bar).
-
-#### Headset Battery (WAHTS)
-1. In **Admin View**, select **Setup**.  
-2. Navigate to the **WAHTS** section.  
-3. Confirm that the **preferred headset** listed under *Preferred* is the one you intend to use.  
-   - If not, click **Remove**, then **Connect**, and select the desired headset from the **Devices** list.  
-4. The **battery level** for the WAHTS headset will be displayed once connected.  
-   - Charge the headset **overnight if needed**, but **avoid charging for more than two consecutive nights**.  
-   - Low battery can cause **errors** during testing.
-<img width="380" height="630" alt="image" src="https://github.com/user-attachments/assets/97e1e812-7947-4103-a3d8-a42e0f945a49" />
+    <img width="380" height="630" alt="image" src="https://github.com/user-attachments/assets/97e1e812-7947-4103-a3d8-a42e0f945a49" />
 
 
 
-## 2. Starting the Test Session
+## 3. Starting the Test Session
 1. From the **Admin View**, select **Exam View**.  
 2. Tap **Begin** to start the test session.  
 3. Select the **participant’s preferred language**.  
@@ -51,7 +65,7 @@ Before beginning any test session, ensure both the **tablet** and **headset** ba
 
 
 
-## 3. Test Sequence
+## 4. Test Sequence
 The protocol automatically runs the following exams **in order**:
 
 1. Manual Audiometry  
@@ -70,7 +84,7 @@ The protocol automatically runs the following exams **in order**:
 
 
 
-## 4. Critical Instructions
+## 5. Critical Instructions
 - ⚠️**Do not skip** *Manual Audiometry* or *Most Comfortable Level (MCL)*, even for administrative or test runs.  
   - All subsequent tests (except *High Frequency Manual Audiometry, 10–16 kHz*) use these results to determine their **starting levels**.  
   - Skipping them will cause later tests to use **default values**, which may invalidate the session.
@@ -84,7 +98,7 @@ The protocol automatically runs the following exams **in order**:
 
 
 
-## 5. Test Menu Overview
+## 6. Test Menu Overview
 
 ### Practice Exams
 - Practice: Manual Audiometry  
@@ -117,7 +131,7 @@ The protocol automatically runs the following exams **in order**:
 
 
 
-## 6. Troubleshooting
+## 7. Troubleshooting
 
 | **Issue** | **Possible Cause** | **Action** |
 |------------|--------------------|-------------|
@@ -128,7 +142,7 @@ The protocol automatically runs the following exams **in order**:
 
 
 
-## 7. Administrative Guidelines
+## 8. Administrative Guidelines
 - **Do not change** any settings in the **Admin page** unless explicitly instructed by **Suwen**.  
   - Suwen maintains a **backup copy** of the current default configuration.  
 - If the **TabSINT APK** or firmware is ever updated, **run through the entire protocol** to verify all tests function correctly.
