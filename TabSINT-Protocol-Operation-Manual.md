@@ -171,9 +171,18 @@ When running **HINT Presentation 1**, the test will only advance if the particip
 ## 8. Administrative Guidelines
 - **Do not change** any settings in the **Admin page** unless explicitly instructed by **Suwen**.  
   - Suwen maintains a **backup copy** of the current default configuration.  
+
 - If the **TabSINT APK** or firmware is ever updated, **run through the entire protocol** to verify all tests function correctly.
 
+- Updating Protocols via GitLab
+To update a protocol in **TabSINT** using **GitLab**:
 
+1. Navigate to the **Protocols** tab in TabSINT.  
+2. In the **Protocols** section, locate the **project** you wish to update.  
+3. Ensure the **yellow highlight** is on the target project (indicating it is selected).  
+4. Click the **green “Update”** button to apply the latest version of the protocol from GitLab.  
+
+> 💡 After updating, verify that all expected tests and media are present by running a full protocol check.
 
 
 
