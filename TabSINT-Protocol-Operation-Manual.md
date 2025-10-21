@@ -6,9 +6,9 @@
 E0010036 (ChaFileSystem dolphin_6 and Firmware 2025-10-17_dolphin_7 installed)\
 high-output headset：C3310341
 
-## Turning On and Preparing the WAHTS Headset
+## 1. Turning On and Preparing the WAHTS Headset
 
-### 1. Power On (Shipping Switch)
+### Power On (Shipping Switch)
 Each **WAHTS headset** has a **shipping switch** located inside the **right (red) ear cup**.  
 <img width="589" height="306" alt="image" src="https://github.com/user-attachments/assets/89bf889d-9628-4813-9163-5f2bc7edd7c8" />
 
