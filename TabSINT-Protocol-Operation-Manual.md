@@ -2,9 +2,9 @@
 **Project:** Auditory Tests to Predict Alzheimer’s Disease\
 **Prepared by:** Space Medicine Innovation Lab\
 **Last Updated Version:** 31ddffb0\
-**WAHTS device for Montreal:** 
-- E0010036 (ChaFileSystem dolphin_6 and Firmware 2025-10-17_dolphin_7 installed)
-- high-output headset：C3310341
+**WAHTS device for Montreal:**\
+E0010036 (ChaFileSystem dolphin_6 and Firmware 2025-10-17_dolphin_7 installed)\
+high-output headset：C3310341
 
 ## Turning On and Preparing the WAHTS Headset
 
