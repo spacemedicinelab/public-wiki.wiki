@@ -174,7 +174,7 @@ When running **HINT Presentation 1**, the test will only advance if the particip
 
 - If the **TabSINT APK** or firmware is ever updated, **run through the entire protocol** to verify all tests function correctly.
 
-- Updating Protocols via GitLab
+### Updating Protocols via GitLab
 To update a protocol in **TabSINT** using **GitLab**:
 
 1. Navigate to the **Protocols** tab in TabSINT.  
