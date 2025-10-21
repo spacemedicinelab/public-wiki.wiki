@@ -159,19 +159,7 @@ When running **HINT Presentation 1**, the test will only advance if the particip
 > 💡 This ensures accurate calibration and prevents progression with incomplete data.
 
 
-
-## 7. Troubleshooting
-
-| **Issue** | **Possible Cause** | **Action** |
-|------------|--------------------|-------------|
-| During TDT Noise test, you hear **babble** with **beeps** | Incorrect media triggered from the headset| Exit to **Main Menu**, reselect **Triple Digit Test — Energetic Noise** test, and restart |
-| During TDT 2 Talker Babble test, you hear **noise** with **beeps** | Incorrect media triggered from the headset| Exit to **Main Menu**, reselect **Triple Digit Test — Two-Talker Babble** test, and restart |
-| Error messages appear during tests | Low headset battery | Reconnect or recharge headset |
-| Sound not detected or inconsistent | Wrong headset connected | Verify and reconnect in **Admin → Setup → WAHTS** |
-
-
-
-## 8. Administrative Guidelines
+## 7. Administrative Guidelines
 - **Do not change** any settings in the **Admin page** unless explicitly instructed by **Suwen**.  
   - Suwen maintains a **backup copy** of the current default configuration.  
 
@@ -189,4 +177,12 @@ To update a protocol in **TabSINT** using **GitLab**:
 
 
 
+## 8. Troubleshooting
+
+| **Issue** | **Possible Cause** | **Action** |
+|------------|--------------------|-------------|
+| During TDT Noise test, you hear **babble** with **beeps** | Incorrect media triggered from the headset| Exit to **Main Menu**, reselect **Triple Digit Test — Energetic Noise** test, and restart |
+| During TDT 2 Talker Babble test, you hear **noise** with **beeps** | Incorrect media triggered from the headset| Exit to **Main Menu**, reselect **Triple Digit Test — Two-Talker Babble** test, and restart |
+| Error messages appear during tests | Low headset battery | Reconnect or recharge headset |
+| Sound not detected or inconsistent | Wrong headset connected | Verify and reconnect in **Admin → Setup → WAHTS** |
 
