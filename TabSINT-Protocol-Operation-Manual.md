@@ -52,18 +52,18 @@ Before beginning any test session, ensure both the **tablet** and **headset** ba
 
 #### - Headset Battery (WAHTS)
 1. In **Admin View**, select **Setup**.  
+   ><img width="533" height="130" alt="image" src="https://github.com/user-attachments/assets/a513cae4-cb8c-4b8e-8c68-baeb0a64d633" />
+
 2. Navigate to the **WAHTS** section.  
 3. Confirm that the **preferred headset** listed under *Preferred* is the one you intend to use.  
    - If not, click **Remove**, then **Connect**, and select the correct headset serial number from the list.  
 4. **Regardless of current connection status**, disconnect and reconnect the headset to check the actual battery level **when the headset is not charging**.  
    - When the headset **is charging**, the battery level will always appear as a **full green bar (100%)**, which does not reflect the real charge state.  
-<img width="489" height="511" alt="image" src="https://github.com/user-attachments/assets/671ad3a2-d153-4e0b-9757-86e44a29b70b" />
+     ><img width="489" height="511" alt="image" src="https://github.com/user-attachments/assets/671ad3a2-d153-4e0b-9757-86e44a29b70b" />
 
 5. Charge the headset **overnight if needed**, but **avoid charging for more than two consecutive nights**.  
-
-> ⚠️ <mark>Low battery can cause errors or interruptions during testing.</mark>
-
-><img width="380" height="630" alt="image" src="https://github.com/user-attachments/assets/97e1e812-7947-4103-a3d8-a42e0f945a49" />
+   - ⚠️ <mark>Low battery can cause errors or interruptions during testing.</mark>
+     ><img width="523" height="831" alt="image" src="https://github.com/user-attachments/assets/2235dc51-9404-450e-90c8-7fe7b1ea0f20" />
 
 
 
@@ -138,25 +138,27 @@ The protocol automatically runs the following exams **in order**:
   -  Do **not** simply return to the main menu to rerun individual tests.
 
 ### Manual Audiometry
-- The **Manual Audiometry** test requires **administrator assistance**.  
+- The **Manual Audiometry** test requires **administrator assistance**. 
+  ><img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/08f350fa-dbed-4913-b943-571658c209ff" />
+ 
 Follow the steps below carefully:
-
-1. The admin should **control playback** by clicking *Play Tone*.
+1. The admin should **control playback** by clicking <img width="80" height="20" alt="image" src="https://github.com/user-attachments/assets/81e41f22-7318-45f1-a23e-1e3683da2f23" />.
 2. After each tone presentation, **ask the participant** whether they can hear the sound.  
 3. Gradually **lower the tone level** until the participant reports they can no longer hear it.  
 4. Then, **increase the tone level slightly** and confirm again whether it is audible.  
 5. Repeat this process several times to determine the **threshold** — the lowest level the participant can reliably detect.  
-6. Once the final threshold is determined, **record it immediately**.
+6. Once the final threshold is determined, **<img width="80" height="20" alt="image" src="https://github.com/user-attachments/assets/c38a61d2-ba54-49fe-a247-20a50966af37" /> immediately**.
 
 > ⚠️ <mark>After entering each threshold value, verify that the data has been successfully recorded in the results table before proceeding.</mark>
 
 
 ### Hearing in Noise Test (HINT)
 When running **HINT Presentation 1**, the test will only advance if the participant correctly identifies **all words** in the first sentence list.
-
 - If the participant does **not** hear or correctly repeat all words in *Presentation 1*,  
   the system will **not proceed to the next presentation**.
 - Repeat the trial until all words in *Presentation 1* are heard and correctly identified before continuing.
+
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/03508416-97b5-4dcd-a977-8af3ed8bbf3d" />
 
 > 💡 This ensures accurate calibration and prevents progression with incomplete data.
 
@@ -172,8 +174,8 @@ To update a protocol in **TabSINT** using **GitLab**:
 
 1. Navigate to the **Protocols** tab in TabSINT.  
 2. In the **Protocols** section, locate the **project** you wish to update.  
-3. Ensure the **yellow highlight** is on the target project (indicating it is selected).  
-4. Click the **green “Update”** button to apply the latest version of the protocol from GitLab.  
+3. Ensure the <mark> **yellow highlight** </mark> is on the target project (indicating it is selected).  
+4. Click the <img width="80" height="20" alt="image" src="https://github.com/user-attachments/assets/3e3e8390-997e-4872-bb8b-c31d5ea9e908" /> to apply the latest version of the protocol from GitLab.  
 <img width="507" height="372" alt="image" src="https://github.com/user-attachments/assets/eaa8a8da-ac87-42b9-9b3e-94f31389eafd" />
 
 > 💡 After updating, verify that all expected tests and media are present by running a full protocol check.
