@@ -57,11 +57,13 @@ Before beginning any test session, ensure both the **tablet** and **headset** ba
    - If not, click **Remove**, then **Connect**, and select the correct headset serial number from the list.  
 4. **Regardless of current connection status**, disconnect and reconnect the headset to check the actual battery level **when the headset is not charging**.  
    - When the headset **is charging**, the battery level will always appear as a **full green bar (100%)**, which does not reflect the real charge state.  
+<img width="489" height="511" alt="image" src="https://github.com/user-attachments/assets/671ad3a2-d153-4e0b-9757-86e44a29b70b" />
+
 5. Charge the headset **overnight if needed**, but **avoid charging for more than two consecutive nights**.  
 
 > ⚠️ <mark>Low battery can cause errors or interruptions during testing.</mark>
 
-<img width="380" height="630" alt="image" src="https://github.com/user-attachments/assets/97e1e812-7947-4103-a3d8-a42e0f945a49" />
+><img width="380" height="630" alt="image" src="https://github.com/user-attachments/assets/97e1e812-7947-4103-a3d8-a42e0f945a49" />
 
 
 
@@ -172,6 +174,7 @@ To update a protocol in **TabSINT** using **GitLab**:
 2. In the **Protocols** section, locate the **project** you wish to update.  
 3. Ensure the **yellow highlight** is on the target project (indicating it is selected).  
 4. Click the **green “Update”** button to apply the latest version of the protocol from GitLab.  
+<img width="507" height="372" alt="image" src="https://github.com/user-attachments/assets/eaa8a8da-ac87-42b9-9b3e-94f31389eafd" />
 
 > 💡 After updating, verify that all expected tests and media are present by running a full protocol check.
 
