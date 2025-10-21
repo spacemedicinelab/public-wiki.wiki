@@ -84,23 +84,7 @@ The protocol automatically runs the following exams **in order**:
 > **Note:**  
 > Each test (except Most Comfortable Level) includes a **practice session** before the formal test.
 
-
-
-## 5. Critical Instructions
-- ⚠️**Do not skip** *Manual Audiometry* or *Most Comfortable Level (MCL)*, even for administrative or test runs.  
-  - All subsequent tests (except *High Frequency Manual Audiometry, 10–16 kHz*) use these results to determine their **starting levels**.  
-  - Skipping them will cause later tests to use **default values**, which may invalidate the session.
-
-- If *Manual Audiometry* or *MCL* need to be **repeated**, you must **restart the entire exam**:
-  - Tap the **menu icon (four horizontal bars)** in the upper-right corner.  
-  - Choose one of the following:
-     - **Reset Exam and Submit Partial Results** – saves the current *Subject ID* data before restarting.  
-     - **Reset Exam and Discard Results** – restarts the exam and discards all data for the current subject.  
-  -  Do **not** simply return to the main menu to rerun individual tests.
-
-
-
-## 6. Test Menu Overview
+## 5. Test Menu Overview
 
 ### Practice Exams
 - Practice: Manual Audiometry  
@@ -130,6 +114,43 @@ The protocol automatically runs the following exams **in order**:
 
 ### Alternative Test (as needed)
 - **High Frequency Audiometry Test (10–16 kHz)**
+
+
+
+## 6. Critical Instructions
+- ⚠️**Do not skip** *Manual Audiometry* or *Most Comfortable Level (MCL)*, even for administrative or test runs.  
+  - All subsequent tests (except *High Frequency Manual Audiometry, 10–16 kHz*) use these results to determine their **starting levels**.  
+  - Skipping them will cause later tests to use **default values**, which may invalidate the session.
+
+- If *Manual Audiometry* or *MCL* need to be **repeated**, you must **restart the entire exam**:
+  - Tap the **menu icon (four horizontal bars)** in the upper-right corner.  
+  - Choose one of the following:
+     - **Reset Exam and Submit Partial Results** – saves the current *Subject ID* data before restarting.  
+     - **Reset Exam and Discard Results** – restarts the exam and discards all data for the current subject.  
+  -  Do **not** simply return to the main menu to rerun individual tests.
+
+### Manual Audiometry
+- The **Manual Audiometry** test requires **administrator assistance**.  
+Follow the steps below carefully:
+
+1. The admin should **control playback** by clicking *Play Tone*.
+2. After each tone presentation, **ask the participant** whether they can hear the sound.  
+3. Gradually **lower the tone level** until the participant reports they can no longer hear it.  
+4. Then, **increase the tone level slightly** and confirm again whether it is audible.  
+5. Repeat this process several times to determine the **threshold** — the lowest level the participant can reliably detect.  
+6. Once the final threshold is determined, **record it immediately**.
+
+> ⚠️ <mark>After entering each threshold value, verify that the data has been successfully recorded in the results table before proceeding.</mark>
+
+
+### Hearing in Noise Test (HINT)
+When running **HINT Presentation 1**, the test will only advance if the participant correctly identifies **all words** in the first sentence list.
+
+- If the participant does **not** hear or correctly repeat all words in *Presentation 1*,  
+  the system will **not proceed to the next presentation**.
+- Repeat the trial until all words in *Presentation 1* are heard and correctly identified before continuing.
+
+> 💡 This ensures accurate calibration and prevents progression with incomplete data.
 
 
 
