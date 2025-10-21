@@ -51,11 +51,14 @@ Before beginning any test session, ensure both the **tablet** and **headset** ba
 1. In **Admin View**, select **Setup**.  
 2. Navigate to the **WAHTS** section.  
 3. Confirm that the **preferred headset** listed under *Preferred* is the one you intend to use.  
-   - If not, click **Remove**, then **Connect**, and select the **serial number of the headset** you wish to connect.  
-4. The **battery level** for the WAHTS headset will be displayed once connected.  
-   - Charge the headset **overnight if needed**, but **avoid charging for more than two consecutive nights**.  
-   - Low battery can cause **errors** during testing.
-    <img width="380" height="630" alt="image" src="https://github.com/user-attachments/assets/97e1e812-7947-4103-a3d8-a42e0f945a49" />
+   - If not, click **Remove**, then **Connect**, and select the correct headset serial number from the list.  
+4. **Regardless of current connection status**, disconnect and reconnect the headset to check the actual battery level **when the headset is not charging**.  
+   - When the headset **is charging**, the battery level will always appear as a **full green bar (100%)**, which does not reflect the real charge state.  
+5. Charge the headset **overnight if needed**, but **avoid charging for more than two consecutive nights**.  
+
+> ⚠️ <mark>Low battery can cause errors or interruptions during testing.</mark>
+
+<img width="380" height="630" alt="image" src="https://github.com/user-attachments/assets/97e1e812-7947-4103-a3d8-a42e0f945a49" />
 
 
 
