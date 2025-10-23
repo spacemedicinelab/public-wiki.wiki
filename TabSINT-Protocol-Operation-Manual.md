@@ -158,6 +158,9 @@ The protocol automatically runs the following exams **in order**:
   -  Do **not** simply return to the main menu to rerun individual tests.
 
 ### Manual Audiometry
+<details>
+<summary>Click to expand</summary>
+
 - The **Manual Audiometry** test requires **administrator assistance**. 
   ><img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/08f350fa-dbed-4913-b943-571658c209ff" />
  
@@ -171,8 +174,12 @@ Follow the steps below carefully:
 
 > ⚠️ <mark>After entering each threshold value, verify that the data has been successfully recorded in the results table before proceeding.</mark>
 
+</details>
 
 ### Hearing in Noise Test (HINT)
+<details>
+<summary>Click to expand</summary>
+
 When running **HINT Presentation 1**, the test will only advance if the participant correctly identifies **all words** in the first sentence list.
 - If the participant does **not** hear or correctly repeat all words in *Presentation 1*,  
   the system will **not proceed to the next presentation**.
@@ -182,14 +189,18 @@ When running **HINT Presentation 1**, the test will only advance if the particip
 
 > 💡 This ensures accurate calibration and prevents progression with incomplete data.
 
+</details>
+
 
 ## 7. Administrative Guidelines
-- **Do not change** any settings in the **Admin page** unless explicitly instructed by **Suwen**.  
-  - Suwen maintains a **backup copy** of the current default configuration.  
+**Please Do not change** any settings in the **Admin page** unless explicitly instructed by **Suwen**; Suwen maintains a **backup copy** of the current default configuration.  
 
-- If the **TabSINT APK** or firmware is ever updated, **run through the entire protocol** to verify all tests function correctly.
+If the **TabSINT APK** or firmware is ever updated, **please run through the entire protocol** to verify all tests function correctly.
 
 ### Uploading Data from TabSINT
+<details>
+<summary>Click to expand</summary>
+
 To export and upload test data collected through TabSINT:
 
 1. Open **TabSINT** and go to the **Admin View** page.  
@@ -204,8 +215,12 @@ To export and upload test data collected through TabSINT:
 6. On your Windows computer, open **File Explorer <img width="35" height="35" alt="image" src="https://github.com/user-attachments/assets/90cf3327-3a0f-47b5-b3fb-808b1b54c200" />** and navigate to: `This PC\Galaxy Tab Active5\Internal storage\Documents\MONTREAL\tabsint-results\Montreal-TabSINT-Protocol`
 7. Locate the exported data files and **upload them to the designated folder on DartFS**.  
 
+</details>
 
 ### Updating Protocols via GitLab
+<details>
+<summary>Click to expand</summary>
+
 To update a protocol in **TabSINT** using **GitLab**:
 
 1. Navigate to the **Protocols** tab in TabSINT.  
@@ -216,6 +231,7 @@ To update a protocol in **TabSINT** using **GitLab**:
 
 > 💡 After updating, verify that all expected tests and media are present by running a full protocol check.
 
+</details>
 
 
 ## 8. Troubleshooting
@@ -226,4 +242,3 @@ To update a protocol in **TabSINT** using **GitLab**:
 | During TDT 2 Talker Babble test, you hear **noise** with **beeps** | Incorrect media triggered from the headset| Exit to **Main Menu**, reselect **Triple Digit Test — Two-Talker Babble** test, and restart |
 | Error messages appear during tests | Low headset battery | Reconnect or recharge headset |
 | Sound not detected or inconsistent | Wrong headset connected | Verify and reconnect in **Admin → Setup → WAHTS** |
-
