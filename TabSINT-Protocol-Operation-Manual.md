@@ -213,8 +213,10 @@ To export and upload test data collected through TabSINT:
 5. Next, **connect the tablet to your Windows computer** using a USB cable.  
 - If a pop-up appears on the tablet asking to “Allow access to data”, select **Allow**.  
 6. On your Windows computer, open **File Explorer <img width="35" height="35" alt="image" src="https://github.com/user-attachments/assets/90cf3327-3a0f-47b5-b3fb-808b1b54c200" />** and navigate to: `This PC\Galaxy Tab Active5\Internal storage\Documents\MONTREAL\tabsint-results\Montreal-TabSINT-Protocol`
-7. Locate the exported data files and **upload them to the designated folder on DartFS**.  
 
+   ><img width="585" height="381" alt="image" src="https://github.com/user-attachments/assets/a2c8f0f8-aa9d-49ea-acac-771ecf8f1a92" />
+7. Locate the exported data files (JSON format) and **upload them to the designated folder on DartFS**.  
+   
 </details>
 
 ### Updating Protocols via GitLab
