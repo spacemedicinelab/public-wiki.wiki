@@ -141,7 +141,7 @@ The protocol automatically runs the following exams **in order**:
 > Some *Formal Exams* still contain **practice components** integrated within the protocol.
 
 ### Alternative Test (as needed)
-- **High Frequency Audiometry Test (10–16 kHz)**
+- High Frequency Audiometry Test (10–16 kHz)
 
 
 
