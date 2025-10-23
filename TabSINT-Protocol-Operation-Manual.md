@@ -9,6 +9,26 @@
 - E0010036 (ChaFileSystem dolphin_6 and Firmware 2025-10-17_dolphin_7 installed)
 - high-output headset：C3310341
 
+## Table of Contents
+1. [Turning On and Preparing the WAHTS Headset](#1-turning-on-and-preparing-the-wahts-headset)
+   - [Power On (Shipping Switch)](#power-on-shipping-switch)
+   - [Charging the WAHTS](#charging-the-wahts)
+   - [Sleep and Wake Behavior](#sleep-and-wake-behavior)
+2. [Preparation](#2-preparation)
+   - [Tablet Setup](#tablet-setup)
+   - [Battery Checks](#battery-checks)
+3. [Starting the Test Session](#3-starting-the-test-session)
+4. [Test Sequence](#4-test-sequence)
+5. [Test Menu Overview](#5-test-menu-overview)
+6. [Critical Instructions](#6-critical-instructions)
+   - [Manual Audiometry](#manual-audiometry)
+   - [Hearing in Noise Test (HINT)](#hearing-in-noise-test-hint)
+7. [Administrative Guidelines](#7-administrative-guidelines)
+   - [Uploading Data from TabSINT](#uploading-data-from-tabsint)
+   - [Updating Protocols via GitLab](#updating-protocols-via-gitlab)
+8. [Troubleshooting](#8-troubleshooting)
+
+
 ## 1. Turning On and Preparing the WAHTS Headset
 
 ### Power On (Shipping Switch)
@@ -168,6 +188,22 @@ When running **HINT Presentation 1**, the test will only advance if the particip
   - Suwen maintains a **backup copy** of the current default configuration.  
 
 - If the **TabSINT APK** or firmware is ever updated, **run through the entire protocol** to verify all tests function correctly.
+
+### Uploading Data from TabSINT
+To export and upload test data collected through TabSINT:
+
+1. Open **TabSINT** and go to the **Admin View** page.  
+2. From the top navigation bar, select **Results**. 
+   ><img width="557" height="139" alt="image" src="https://github.com/user-attachments/assets/d3334642-d62d-4f0a-949d-94b188191aca" />
+ 
+3. Under the **Completed Tests** section, click the **blue “Export”** button to export **all completed tests** at once.
+   ><img width="550" height="348" alt="image" src="https://github.com/user-attachments/assets/61b326fd-7300-423d-9a70-41351ba51eb8" />
+4. The exported data will be automatically saved on the tablet at **My Files <img width="35" height="35" alt="image" src="https://github.com/user-attachments/assets/648cc57b-e9c7-4953-b7a0-29b3c12de4ff" />**: `Documents\MONTREAL\tabsint-results\Montreal-TabSINT-Protocol`
+5. Next, **connect the tablet to your Windows computer** using a USB cable.  
+- If a pop-up appears on the tablet asking to “Allow access to data”, select **Allow**.  
+6. On your Windows computer, open **File Explorer <img width="35" height="35" alt="image" src="https://github.com/user-attachments/assets/90cf3327-3a0f-47b5-b3fb-808b1b54c200" />** and navigate to: `This PC\Galaxy Tab Active5\Internal storage\Documents\MONTREAL\tabsint-results\Montreal-TabSINT-Protocol`
+7. Locate the exported data files and **upload them to the designated folder on DartFS**.  
+
 
 ### Updating Protocols via GitLab
 To update a protocol in **TabSINT** using **GitLab**:
