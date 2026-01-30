@@ -1,3 +1,5 @@
+**Author:** Suwen W.
+
 This guide will help you set up the offline PATH program, also known as VSS or NASA Expedition-APPP, using Docker on your macOS machine.
 
 # Table of Contents
